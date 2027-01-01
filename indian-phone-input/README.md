@@ -2,6 +2,8 @@
 
 A zero-dependency React input for Indian (`+91`) mobile numbers.
 
+![Indian Phone Input preview](./preview.jpg)
+
 - Auto-formats digits as `XXXXX XXXXX`
 - Validates 10-digit numbers starting with `6`, `7`, `8`, or `9`
 - Handles error, valid, and disabled states
