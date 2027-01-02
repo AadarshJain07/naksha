@@ -1,0 +1,109 @@
+:root {
+  --otp-bg: #fff;
+  --otp-border: #dcd7ce;
+  --otp-border-focus: #c85a17;
+  --otp-text: #171614;
+  --otp-muted: #726c63;
+  --otp-error: #b42318;
+  --otp-valid: #1b6e42;
+  --otp-valid-bg: #edf7f1;
+  --otp-radius: 6px;
+}
+
+.otp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: system-ui, -apple-system, sans-serif;
+  width: fit-content;
+}
+
+.otp-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.otp-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--otp-text);
+}
+
+.otp-clear {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 12px;
+  color: var(--otp-muted);
+  cursor: pointer;
+}
+
+.otp-clear:hover:not(:disabled) {
+  color: var(--otp-text);
+}
+
+.otp-row {
+  display: flex;
+  gap: 8px;
+}
+
+.otp-box {
+  width: 46px;
+  height: 52px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  border: 1px solid var(--otp-border);
+  border-radius: var(--otp-radius);
+  background: var(--otp-bg);
+  color: var(--otp-text);
+  outline: 0;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.otp-box:focus {
+  border-color: var(--otp-border-focus);
+  box-shadow: 0 0 0 3px rgba(200, 90, 23, 0.14);
+}
+
+.otp-box.is-error {
+  border-color: var(--otp-error);
+}
+
+.otp-box.is-valid {
+  border-color: var(--otp-valid);
+  background: var(--otp-valid-bg);
+}
+
+.otp-box:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.otp-msg {
+  font-size: 12px;
+  min-height: 16px;
+}
+
+.otp-msg .is-hint {
+  color: var(--otp-muted);
+}
+
+.otp-msg .is-error {
+  color: var(--otp-error);
+}
+
+.otp-msg .is-valid {
+  color: var(--otp-valid);
+}
+
+@media (max-width: 420px) {
+  .otp-box {
+    width: 40px;
+    height: 46px;
+    font-size: 18px;
+  }
+}
